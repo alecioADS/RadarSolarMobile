@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/icon_bg" />
+    <!-- O símbolo completo ocupa 52% da camada: fica dentro da área segura
+         inclusive em launchers com máscara circular e efeito de movimento. -->
+    <foreground>
+        <inset android:drawable="@drawable/symbol" android:inset="24%" />
+    </foreground>
+</adaptive-icon>

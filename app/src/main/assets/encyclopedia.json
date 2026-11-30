@@ -1,0 +1,344 @@
+[
+  {
+    "id": "sun",
+    "title": "O Sol e seu ciclo magnético",
+    "category": "O Sol",
+    "summary": "Nossa estrela é dinâmica: suas camadas e seu campo magnético mudam continuamente.",
+    "sections": [
+      {
+        "title": "Uma estrela de plasma",
+        "text": "Plasma é matéria com partículas eletricamente carregadas. No Sol, esse material conduz eletricidade e interage com campos magnéticos. A fotosfera é a camada de onde vem a maior parte da luz visível; acima ficam a cromosfera e a coroa, atmosfera externa muito rarefeita."
+      },
+      {
+        "title": "Manchas e regiões ativas",
+        "text": "Manchas solares parecem escuras porque são mais frias que seus arredores. Campos magnéticos intensos dificultam o transporte de energia naquele local. Conjuntos de manchas podem marcar regiões ativas, onde estruturas magnéticas evoluem e podem produzir erupções."
+      },
+      {
+        "title": "Mínimo e máximo",
+        "text": "O número de manchas tende a variar em ciclos de aproximadamente 11 anos, com duração e intensidade variáveis. No mínimo há menos manchas; no máximo, mais regiões ativas e oportunidades de erupções. O ciclo não permite prever sozinho a data de uma tempestade. Mesmo fora do máximo podem ocorrer eventos intensos."
+      },
+      {
+        "title": "Como observar no app",
+        "text": "Uma estrutura brilhante na imagem ultravioleta revela plasma emitindo naquele canal. Ela não equivale automaticamente a um alerta terrestre. Para estudar um dia, compare os dois canais e consulte os boletins com suas datas."
+      }
+    ],
+    "sources": [
+      "https://www.nasa.gov/learning-resources/for-kids-and-students/how-does-the-sun-behave/",
+      "https://science.nasa.gov/sun/sunspots/"
+    ],
+    "related": [
+      "monitor",
+      "flare"
+    ],
+    "keywords": "plasma fotosfera cromosfera coroa manchas ciclo solar mínimo máximo"
+  },
+  {
+    "id": "flare",
+    "title": "Erupções solares e reconexão",
+    "category": "Fenômenos solares",
+    "summary": "Um flare é um aumento súbito de emissão eletromagnética associado à liberação de energia magnética.",
+    "sections": [
+      {
+        "title": "Como a energia é liberada",
+        "text": "Reconexão magnética é a reorganização de campos magnéticos que converte energia em aquecimento, movimento e aceleração de partículas. A emissão de um flare pode durar minutos ou horas. Sua luz chega à Terra em cerca de oito minutos, junto com a informação visual do evento."
+      },
+      {
+        "title": "Classes A, B, C, M e X",
+        "text": "A classificação usa o pico de fluxo de raios X medido perto da Terra na banda de 0,1–0,8 nanômetro. Cada letra representa uma faixa dez vezes maior que a anterior. O número detalha a intensidade: M5 tem cinco vezes o fluxo de M1. A classe X não tem teto numérico."
+      },
+      {
+        "title": "Lendo um boletim",
+        "text": "A classe do flare não é uma escala de tempestade geomagnética. A NOAA usa R para bloqueios de rádio, relacionados à emissão de raios X. Por exemplo, M5 corresponde ao limiar R2. O efeito em HF depende da iluminação e da localização; um flare não confirma a chegada de uma CME."
+      }
+    ],
+    "sources": [
+      "https://www.spaceweather.gov/phenomena/solar-flares-radio-blackouts"
+    ],
+    "related": [
+      "cme",
+      "storms",
+      "comparison"
+    ],
+    "keywords": "flare erupção reconexão A B C M X raios X R2 HF"
+  },
+  {
+    "id": "cme",
+    "title": "Ejeção de massa coronal (CME)",
+    "category": "Fenômenos solares",
+    "summary": "Uma CME transporta plasma e campo magnético da coroa para o espaço interplanetário.",
+    "sections": [
+      {
+        "title": "Uma nuvem em expansão",
+        "text": "Uma configuração magnética pode perder estabilidade e lançar material. Flare e CME podem acompanhar o mesmo episódio, mas são fenômenos distintos: emissão luminosa não é uma nuvem de matéria. Algumas erupções não produzem uma ejeção dirigida à Terra."
+      },
+      {
+        "title": "Trajeto e chegada",
+        "text": "A direção determina se a Terra cruza a estrutura. A velocidade influencia a viagem, que pode durar de menos de um dia a vários dias. A velocidade, isoladamente, não determina a severidade geomagnética."
+      },
+      {
+        "title": "O campo magnético importa",
+        "text": "A orientação do campo transportado controla parte do acoplamento com o ambiente terrestre. Um componente dirigido ao sul por tempo prolongado pode favorecer a transferência de energia para a magnetosfera. Previsões são atualizadas quando chegam novas medições."
+      },
+      {
+        "title": "Exemplo de leitura",
+        "text": "Um boletim de vigilância pode estimar efeitos futuros de uma CME. Confira início e fim de validade no texto original antes de interpretar seu nível como uma ocorrência."
+      }
+    ],
+    "sources": [
+      "https://www.spaceweather.gov/phenomena/coronal-mass-ejections",
+      "https://www.spaceweather.gov/phenomena/geomagnetic-storms"
+    ],
+    "related": [
+      "flare",
+      "storms",
+      "comparison"
+    ],
+    "keywords": "CME ejeção massa coronal nuvem plasma campo magnético"
+  },
+  {
+    "id": "wind",
+    "title": "Vento solar e partículas energéticas",
+    "category": "Fenômenos solares",
+    "summary": "O vento solar é contínuo; eventos de partículas energéticas são populações aceleradas a energias muito maiores.",
+    "sections": [
+      {
+        "title": "Fluxo contínuo",
+        "text": "O vento solar é plasma que escapa da atmosfera solar. Buracos coronais são regiões com campos mais abertos, das quais podem sair correntes rápidas. Ao alcançar fluxos lentos, elas criam regiões de interação e podem perturbar o ambiente terrestre."
+      },
+      {
+        "title": "Partículas aceleradas",
+        "text": "Processos eruptivos e ondas de choque podem acelerar prótons e elétrons. Partículas muito rápidas podem alcançar a vizinhança terrestre em dezenas de minutos. A ligação magnética entre a região de aceleração e o observador também influencia a chegada."
+      },
+      {
+        "title": "Três fenômenos diferentes",
+        "text": "Uma corrente rápida é parte do vento solar; uma CME é uma estrutura ejetada; um evento de partículas energéticas envolve partículas aceleradas. Eles podem coexistir, mas seus horários e efeitos diferem. A escala S da NOAA usa fluxo de prótons energéticos. Um alerta de elétrons não deve receber automaticamente uma classe S."
+      }
+    ],
+    "sources": [
+      "https://www.spaceweather.gov/phenomena/solar-radiation-storm",
+      "https://www.spaceweather.gov/phenomena/coronal-holes"
+    ],
+    "related": [
+      "comparison",
+      "storms"
+    ],
+    "keywords": "vento solar prótons elétrons partículas energéticas SEP buracos coronais S"
+  },
+  {
+    "id": "storms",
+    "title": "Tempestades geomagnéticas e auroras",
+    "category": "Impactos na Terra",
+    "summary": "A resposta da Terra depende da interação entre o vento solar e a magnetosfera.",
+    "sections": [
+      {
+        "title": "Da magnetosfera à luz",
+        "text": "A magnetosfera é a região dominada pelo campo magnético terrestre. Energia transferida do vento solar pode intensificar correntes e acelerar partículas. Quando elas excitam gases da atmosfera superior, a emissão de luz produz auroras. Visibilidade depende também de latitude, escuridão e nuvens."
+      },
+      {
+        "title": "Kp e escala G",
+        "text": "Kp é um índice planetário de perturbação magnética em intervalos de três horas. A escala geomagnética usa G1 a G5, associada aos limiares Kp 5, 6, 7, 8 e 9. Um valor planetário não descreve sozinho a intensidade em cada cidade."
+      },
+      {
+        "title": "Não misture as escalas",
+        "text": "G descreve tempestades geomagnéticas; S, tempestades de radiação solar; R, bloqueios de rádio. Todas vão de 1 a 5, com severidade crescente, mas medem fenômenos distintos. Um boletim G1 não indica R1 nem S1."
+      },
+      {
+        "title": "Aplicando aos alertas",
+        "text": "O app mostra a escala apenas quando ela está expressa no boletim. O horário de emissão é diferente do período de validade: uma previsão pode não se confirmar e um registro antigo pode descrever uma condição já encerrada."
+      }
+    ],
+    "sources": [
+      "https://www.spaceweather.gov/phenomena/geomagnetic-storms",
+      "https://www.spaceweather.gov/noaa-scales-explanation"
+    ],
+    "related": [
+      "impacts",
+      "glossary"
+    ],
+    "keywords": "G1 G2 G3 G4 G5 S R Kp aurora magnetosfera ionosfera geomagnética"
+  },
+  {
+    "id": "impacts",
+    "title": "Impactos no cotidiano e no Brasil",
+    "category": "Impactos na Terra",
+    "summary": "Tecnologias respondem de formas diferentes ao clima espacial. O contexto local é essencial.",
+    "sections": [
+      {
+        "title": "Navegação e agricultura",
+        "text": "GNSS é o conjunto de sistemas de navegação por satélite, incluindo GPS. Mudanças na ionosfera, a camada parcialmente ionizada da atmosfera, podem alterar o sinal e reduzir a precisão ou causar perda de rastreio. Operações de agricultura de precisão podem precisar de verificações adicionais quando a qualidade do posicionamento cai."
+      },
+      {
+        "title": "Comunicação, aviação e satélites",
+        "text": "HF significa alta frequência: essa comunicação usa a ionosfera para alcançar longas distâncias. Absorção aumentada pode prejudicá-la. Rotas polares exigem atenção a comunicação e radiação. Satélites podem sofrer efeitos em eletrônica, carregamento e arrasto atmosférico. Os riscos dependem da órbita e da proteção do equipamento."
+      },
+      {
+        "title": "Redes elétricas",
+        "text": "Variações magnéticas podem induzir correntes em longos condutores. Seus efeitos dependem da rede e da condutividade do solo, além da intensidade da perturbação. Não é correto atribuir uma queda de energia local ao Sol sem dados da operação."
+      },
+      {
+        "title": "Monitoramento brasileiro",
+        "text": "O EMBRACE, no INPE, acompanha o clima espacial e suas consequências para o Brasil. Consulte observações regionais para contextualizar boletins globais. A existência de um alerta não significa falha em todos os receptores ou risco idêntico em todo o país."
+      },
+      {
+        "title": "Exemplo prático",
+        "text": "Se um receptor de agricultura perder precisão, registre horário e local, confira sua qualidade de solução e compare com dados ionosféricos. Um boletim é uma pista contextual, não uma prova de causa."
+      }
+    ],
+    "sources": [
+      "https://www.spaceweather.gov/impacts",
+      "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/clima-espacial"
+    ],
+    "related": [
+      "storms",
+      "monitor"
+    ],
+    "keywords": "Brasil EMBRACE INPE GPS GNSS agricultura HF aviação satélites redes elétricas"
+  },
+  {
+    "id": "monitor",
+    "title": "Como o monitoramento funciona",
+    "category": "Monitoramento",
+    "summary": "Imagem, medição, previsão e alerta respondem a perguntas diferentes.",
+    "sections": [
+      {
+        "title": "As imagens do SDO",
+        "text": "O Solar Dynamics Observatory, SDO, observa o Sol do espaço. Seu Atmospheric Imaging Assembly, AIA, obtém imagens em diferentes faixas. Å significa angstrom, uma unidade de comprimento. Em 171 Å destacam-se estruturas coronais; em 304 Å, material da cromosfera e região de transição. As cores publicadas representam canais ultravioletas, invisíveis aos olhos."
+      },
+      {
+        "title": "O que a imagem não mede",
+        "text": "Uma imagem mostra distribuição de emissão num canal, não a condição geomagnética da Terra. O app preserva as cores oficiais. O horário de consulta indica quando o arquivo foi recebido; ele não substitui o instante de captura e a imagem mais recente publicada pode ter atraso."
+      },
+      {
+        "title": "Do instrumento ao boletim",
+        "text": "Medição é uma observação instrumental, como fluxo de raios X. Previsão estima o que poderá ocorrer. Alerta comunica um limiar ou situação conforme o produto. O Space Weather Prediction Center, SWPC da NOAA, reúne observações e publica produtos operacionais."
+      },
+      {
+        "title": "Como ler no Radar Solar",
+        "text": "Abra o original para conferir código, emissão, limiares e validade. Compare produtos do mesmo fenômeno. Cache indica a última consulta bem-sucedida, não uma nova confirmação. A enciclopédia é educativa e não emite alertas."
+      }
+    ],
+    "sources": [
+      "https://sdo.gsfc.nasa.gov/data/",
+      "https://www.spaceweather.gov/products/alerts-watches-and-warnings"
+    ],
+    "related": [
+      "glossary",
+      "sun"
+    ],
+    "keywords": "SDO AIA 171 304 angstrom imagem medição previsão alerta NOAA SWPC"
+  },
+  {
+    "id": "history",
+    "title": "Linha do tempo: do telégrafo aos satélites",
+    "category": "História",
+    "summary": "Casos documentados mostram como a tecnologia exposta mudou ao longo do tempo.",
+    "sections": [
+      {
+        "title": "1859 • Evento Carrington",
+        "text": "Em 1º de setembro de 1859, observadores registraram uma erupção solar em luz branca. A perturbação geomagnética associada trouxe auroras incomuns e correntes em linhas telegráficas, com choques e relatos de incêndios. Os telégrafos mostram como longos condutores podem ser afetados. Fonte: NOAA, Five historically huge solar events."
+      },
+      {
+        "title": "1989 • Quebec",
+        "text": "Em 13 de março de 1989, uma tempestade geomagnética levou ao colapso da rede da Hydro-Québec. Correntes induzidas e a resposta dos equipamentos contribuíram para a interrupção de energia. Esse caso depende da configuração daquela rede; não significa que toda tempestade cause apagões. Fonte: Hydro-Québec."
+      },
+      {
+        "title": "2003 • Tempestades de Halloween",
+        "text": "Entre outubro e início de novembro de 2003, uma sequência de erupções e ejeções produziu fortes perturbações. Houve interrupção elétrica no norte da Europa, anomalias em satélites e mudanças em rotas aéreas para evitar áreas com problemas de comunicação e radiação. Fonte: NOAA."
+      },
+      {
+        "title": "2024 • Tempestade de Gannon",
+        "text": "Ejeções sucessivas no início de maio de 2024 resultaram em condições geomagnéticas G5 em 10–11 de maio. Auroras apareceram em latitudes incomuns e o aumento do arrasto afetou operações orbitais. Esse evento é geomagnético: G5 não é a classificação de um flare. Fonte: NOAA."
+      },
+      {
+        "title": "Como comparar épocas",
+        "text": "Relatos históricos, medições modernas e impactos operacionais têm coberturas diferentes. Evite comparar apenas o número de falhas: a infraestrutura de 1859 era muito diferente da atual."
+      }
+    ],
+    "sources": [
+      "https://www.noaa.gov/heritage/stories/five-historically-huge-solar-events",
+      "https://www.hydroquebec.com/comprendre/notions-de-base/tempete-mars-1989.html"
+    ],
+    "related": [
+      "impacts",
+      "cme"
+    ],
+    "keywords": "história Carrington 1859 Quebec 1989 Halloween 2003 Gannon maio 2024 G5 linha tempo"
+  },
+  {
+    "id": "comparison",
+    "title": "Comparativo: do Sol à Terra",
+    "category": "Fenômenos solares",
+    "summary": "Use este quadro para distinguir emissão luminosa, nuvens de plasma e partículas rápidas.",
+    "sections": [
+      {
+        "title": "Erupção solar / flare",
+        "text": "O que sai: radiação eletromagnética, incluindo raios X e ultravioleta.\nComo viaja: à velocidade da luz, cerca de oito minutos até a Terra.\nPerto da Terra: pode alterar a ionosfera no lado diurno e afetar rádio HF; consulte a escala R."
+      },
+      {
+        "title": "CME",
+        "text": "O que sai: grande estrutura de plasma com campo magnético.\nComo viaja: expande-se pelo espaço, com viagem de horas a dias quando dirigida à Terra.\nPerto da Terra: pode transferir energia à magnetosfera e produzir tempestade geomagnética; consulte a escala G."
+      },
+      {
+        "title": "Partículas energéticas",
+        "text": "O que sai: partículas aceleradas, como prótons.\nComo viajam: seguem trajetórias influenciadas por campos magnéticos e podem chegar muito antes do plasma de uma CME.\nPerto da Terra: aumentam exposição de sistemas espaciais e podem prejudicar comunicação polar; consulte a escala S."
+      },
+      {
+        "title": "Um exemplo de sequência",
+        "text": "A luz de um flare pode ser detectada primeiro, partículas podem chegar depois e a nuvem de uma CME pode levar dias. Isso não é uma sequência obrigatória: direção e conexão magnética podem impedir que parte dos fenômenos alcance a Terra."
+      }
+    ],
+    "sources": [
+      "https://www.spaceweather.gov/phenomena/solar-flares-radio-blackouts",
+      "https://www.spaceweather.gov/phenomena/coronal-mass-ejections",
+      "https://www.spaceweather.gov/phenomena/solar-radiation-storm"
+    ],
+    "related": [
+      "flare",
+      "wind",
+      "storms"
+    ],
+    "keywords": "quadro comparativo viagem radiação partículas CME flare"
+  },
+  {
+    "id": "glossary",
+    "title": "Glossário solar",
+    "category": "Monitoramento",
+    "summary": "Um guia rápido para as siglas dos artigos e dos boletins.",
+    "sections": [
+      {
+        "title": "CME e flare",
+        "text": "CME: ejeção de massa coronal, uma estrutura de plasma e campo magnético lançada da coroa.\nFlare: erupção caracterizada pelo aumento súbito de emissão eletromagnética."
+      },
+      {
+        "title": "Plasma e AIA",
+        "text": "Plasma: matéria com partículas carregadas que respondem a campos eletromagnéticos.\nAIA: Atmospheric Imaging Assembly, instrumento de imagens multicanais do SDO."
+      },
+      {
+        "title": "Kp e magnetosfera",
+        "text": "Kp: índice planetário de perturbação geomagnética, calculado para períodos de três horas.\nMagnetosfera: região do espaço em que o campo magnético da Terra domina a dinâmica de muitas partículas."
+      },
+      {
+        "title": "Ionosfera e GNSS",
+        "text": "Ionosfera: região da atmosfera com elétrons e íons livres que afetam a propagação de rádio.\nGNSS: sistemas globais de navegação por satélite, como GPS, Galileo e outros."
+      },
+      {
+        "title": "Clima espacial e SWPC",
+        "text": "Clima espacial: condições variáveis no Sol, no espaço interplanetário e no ambiente terrestre que podem afetar sistemas tecnológicos.\nSWPC: centro de previsão de clima espacial da NOAA.\nUTC: referência de tempo universal usada neste app para comparar emissões sem ambiguidade de fuso."
+      },
+      {
+        "title": "Escalas G, S e R",
+        "text": "G: perturbação geomagnética. S: tempestade de radiação solar. R: bloqueio de rádio. O número indica severidade dentro de cada escala, não equivalência entre elas."
+      }
+    ],
+    "sources": [
+      "https://www.spaceweather.gov/noaa-scales-explanation",
+      "https://sdo.gsfc.nasa.gov/data/"
+    ],
+    "related": [
+      "monitor",
+      "storms",
+      "comparison"
+    ],
+    "keywords": "glossário CME flare plasma AIA Kp magnetosfera ionosfera GNSS clima espacial UTC SWPC"
+  }
+]

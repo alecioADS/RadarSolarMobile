@@ -1,0 +1,35 @@
+{
+  "latest_reports": [
+    {
+      "file": "app/build/test-results/testDebugUnitTest/TEST-br.com.radarsolar.SolarTest.xml",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "timestamp": "2026-11-30T17:58:25.351Z",
+      "cases": [
+        "br.com.radarsolar.SolarTest.warningIsNotConfirmedOccurrence",
+        "br.com.radarsolar.SolarTest.allTimesHaveExplicitUtcAndSearchIgnoresAccents",
+        "br.com.radarsolar.SolarTest.passwordRejectsWrongCredentialAndUsesUniqueSalt",
+        "br.com.radarsolar.SolarTest.scaleRequiresExplicitNoaaField",
+        "br.com.radarsolar.SolarTest.parserPreservesOriginalAndSortsDescending"
+      ]
+    },
+    {
+      "file": "app/build/outputs/androidTest-results/connected/debug/TEST-Medium_Phone_API_37.0(AVD) - 17-_app-.xml",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "timestamp": "2026-11-30T23:29:43",
+      "cases": [
+        "br.com.radarsolar.DocumentationCaptureTest.captureRealApplicationFlow"
+      ]
+    }
+  ],
+  "historical_instrumented_passed": [
+    "DatabaseTest.eventsAreIsolatedAndDoubleSaveIsIgnored",
+    "LaunchTest.mainActivityOpens",
+    "KnowledgeNavigationTest.backRemainsVisibleAfterScrollingArticle",
+    "KnowledgeNavigationTest.indexHasVisibleReturnToHome"
+  ],
+  "historical_note": "Execução anterior confirmada nesta sessão; o relatório XML atual do Gradle foi substituído pelo teste documental."
+}

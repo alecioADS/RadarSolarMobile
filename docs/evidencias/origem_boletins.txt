@@ -1,0 +1,1 @@
+Boletins reais NOAA preservados em cache histórico para demonstração. Fonte: https://services.swpc.noaa.gov/products/alerts.json. Consulta original: 2026-11-30T15:25:05.693203Z. Fixture exclusiva de androidTest, fora do fluxo normal.

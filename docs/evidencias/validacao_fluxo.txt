@@ -1,0 +1,1 @@
+Cadastro, senha inválida, login, navegação, retorno da enciclopédia e capturas concluídos. Persistência do evento conferida quando o feed respondeu. Horários das capturas pertencem ao emulador.

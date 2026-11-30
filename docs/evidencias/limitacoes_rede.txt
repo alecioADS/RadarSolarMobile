@@ -1,0 +1,1 @@
+Imagens NASA: ver as capturas reais de erro se a consulta remota falhar. Boletins: rede ou cache histórico real, explicitamente identificado pela interface. Teste sem simulação de resposta operacional atual.

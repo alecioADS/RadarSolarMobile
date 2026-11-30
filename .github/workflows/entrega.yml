@@ -17,12 +17,14 @@ jobs:
           distribution: temurin
           java-version: '21'
       - name: Restaurar arquivos preparados
-        run: python3 .delivery/restore.py
+        run: |
+          if [ -f .delivery/restore.py ]; then python3 .delivery/restore.py; fi
       - name: Registrar código e relatório
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add .run app gradle tools docs README.md build.gradle.kts settings.gradle.kts gradle.properties gradlew gradlew.bat .gitignore
+          if [ -d .delivery ]; then git rm -r .delivery; fi
           git diff --cached --quiet || git commit -m 'feat: entregar Radar Solar Android e relatório técnico'
           git push origin HEAD:${{ github.ref_name }}
       - name: Compilar e testar o código entregue
@@ -36,6 +38,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           tag=v1.0.0-entrega
-          git tag "$tag"
-          git push origin "$tag"
-          gh release create "$tag" entrega-professor/Radar_Solar_Relatorio_Tecnico.pdf entrega-professor/Radar_Solar_Projeto_Android_Studio.zip entrega-professor/Radar_Solar.apk --title 'Radar Solar 1.0 - Entrega acadêmica' --notes-file docs/RELEASE_NOTES.md
+          if git rev-parse "refs/tags/$tag" >/dev/null 2>&1; then
+            test "$(git rev-parse "refs/tags/$tag")" = "$(git rev-parse HEAD)"
+          else
+            git tag "$tag"
+            git push origin "$tag"
+          fi
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" entrega-professor/Radar_Solar_Relatorio_Tecnico.pdf entrega-professor/Radar_Solar_Projeto_Android_Studio.zip entrega-professor/Radar_Solar.apk --clobber
+          else
+            gh release create "$tag" entrega-professor/Radar_Solar_Relatorio_Tecnico.pdf entrega-professor/Radar_Solar_Projeto_Android_Studio.zip entrega-professor/Radar_Solar.apk --title 'Radar Solar 1.0 - Entrega acadêmica' --notes-file docs/RELEASE_NOTES.md
+          fi

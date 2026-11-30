@@ -1,0 +1,13 @@
+.gradle/
+.gradle-user/
+.gradle-local/
+**/build/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+.DS_Store
+tmp/
+RadarSolar-debug.apk
+entrega-professor/
